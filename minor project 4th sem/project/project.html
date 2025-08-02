@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TownJob - Find Local & Remote Jobs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <header class="navbar">
+    <div class="logo">T<span>ownJob</span></div>
+    <nav class="nav-links" id="nav-links">
+      <ul>
+        <li><a href="#">Find Jobs</a>
+         <div class="dropdown">
+        <div class="dropdown-column">
+          <h4>| Popular categories |</h4>
+          <a href="#">IT jobs</a>
+          <a href="#">Sales jobs</a>
+          <a href="#">Marketing jobs</a>
+          <a href="#">Data Science jobs</a>
+          <a href="#">HR jobs</a>
+          <a href="#">Engineering jobs</a>
+        </div>
+        <div class="dropdown-column">
+          <h4>| Jobs in demand |</h4>
+          <a href="#">Fresher jobs</a>
+          <a href="#">MNC jobs</a>
+          <a href="#">Remote jobs</a>
+          <a href="#">Work from home jobs</a>
+          <a href="#">Walk-in jobs</a>
+          <a href="#">Part-time jobs</a>
+        </div>
+        <div class="dropdown-column">
+          <h4>| Jobs by location |</h4>
+          <a href="#">Jobs in Delhi</a>
+          <a href="#">Jobs in Mumbai</a>
+          <a href="#">Jobs in Bangalore</a>
+          <a href="#">Jobs in Hyderabad</a>
+          <a href="#">Jobs in Chennai</a>
+          <a href="#">Jobs in Pune</a>
+        </div>
+      </div>
+    </li>
+        <li><a href="#">Post a Job</a></li>
+        <li><a href="#">Companies</a>
+        <div class="dropdown2">
+        <div class="dropdown2-section">
+          <div class="dropdown2-title">Explore Categories</div>
+          <a href="#">Unicorn</a>
+          <a href="#">MNC</a>
+          <a href="#">Startup</a>
+          <a href="#">Product based</a>
+          <a href="#">Internet</a>
+        </div>
+        <div class="dropdown2-section">
+          <div class="dropdown2-title">Explore Collections</div>
+          <a href="#">Top companies</a>
+          <a href="#">IT companies</a>
+          <a href="#">Fintech companies</a>
+          <a href="#">Sponsored companies</a>
+          <a href="#">Featured companies</a>
+          <a href="#">Research companies</a>
+        </div>
+        <div class="dropdown2-section">
+          <div class="dropdown2-title">Research companies</div>
+          <a href="#">Interview questions</a>
+          <a href="#">Company salaries</a>
+          <a href="#">Company reviews</a>
+          <a href="#">Salary Calculator</a>
+        </div>
+      </div></li>
+        <li><a href="#">Services</a>
+        <div class="dropdown2">
+    <div class="dropdown2-section">
+      <div class="dropdown2-title">Resume Writing</div>
+      <a href="#">Text Resume</a>
+      <a href="#">Visual Resume</a>
+      <a href="#">Resume Critique</a>
+    </div>
+    <div class="dropdown2-section">
+      <div class="dropdown2-title">Job Services</div>
+      <a href="#">Find Jobs</a>
+      <a href="#">Jobs4U</a>
+      <a href="#">Priority Applicant</a>
+      <a href="#">Contact Us</a>
+    </div>
+    <div class="dropdown2-section">
+      <div class="dropdown2-title">Recruiter Visibility</div>
+      <a href="#">Get Recruiter's Attention</a>
+      <a href="#">Resume Display</a>
+    </div>
+    <div class="dropdown2-section">
+      <div class="dropdown2-title">Plans & Resources</div>
+      <a href="#">Monthly Subscriptions</a>
+      <a href="#">Basic & Premium Plans</a>
+      <a href="#">Resume Maker</a>
+      <a href="#">Resume Quality Score</a>
+      <a href="#">Resume Samples</a>
+      <a href="#">Job Letter Samples</a>
+    </div>
+  </div>
+</li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <select id="language-select" aria-label="Select Language">
+        <option value="en">English</option>
+        <option value="hi">Hindi</option>
+      </select>
+    </nav>
+    <div class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" role="button" tabindex="0">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+ 
+  <main class="hero">
+    <div class="signin">
+      <button><a href="singin.html">Sign In</a></button>
+    </div>
+    <div class="glow"></div>
+    <div class="hero-content">
+      <p class="small-heading">Welcome to TownJob</p>
+      <h1>Find your next job in your town or work from home</h1>
+      <button id="cta-button">➜ Search Jobs</button>
+    </div>
+  </main>
+
+ 
+  <section class="job-search">
+    <h2>Search for Jobs</h2>
+    <form class="search-form" id="search-form">
+      <input type="text" id="job-title" placeholder="Job title or keyword" />
+      <input type="text" id="location" placeholder="Location or 'Remote'" />
+      <input type="number" id="min-salary" placeholder="Min salary" min="0" />
+      <input type="number" id="max-salary" placeholder="Max salary" min="0" />
+      <select id="job-type">
+        <option value="">All types</option>
+        <option value="remote">Remote</option>
+        <option value="onsite">On-site</option>
+      </select>
+      <button type="submit">🔍 Search</button>
+    </form>
+  </section>
+
+  
+  <section class="job-listings">
+    <h2>Available Jobs</h2>
+    <div class="job-cards" id="job-cards">
+     
+    </div>
+  </section>
+
+  <section class="interview-prep">
+  <div class="interview-card intro">
+    <p class="badge">by TownJob</p>
+    <img src="interview card section.png" alt="Interview Illustration" />
+    <h3>Prepare for your next interview</h3>
+  </div>
+
+  <div class="interview-card companies">
+    <h4>Interview questions by company</h4>
+    <ul>
+      <li><img src="https://logo.clearbit.com/amazon.com" alt=""> Amazon <span>1.7K+ Interviews</span></li>
+      <li><img src="https://logo.clearbit.com/flipkart.com" alt=""> Flipkart <span>488 Interviews</span></li>
+      <li><img src="https://logo.clearbit.com/accenture.com" alt=""> Accenture <span>2K+ Interviews</span></li>
+      <li><img src="https://logo.clearbit.com/cognizant.com" alt=""> Cognizant <span>1.6K+ Interviews</span></li>
+      <li><img src="https://logo.clearbit.com/byjus.com" alt=""> Byjus <span>816 Interviews</span></li>
+      <li><img src="https://logo.clearbit.com/tcs.com" alt=""> TCS <span>2. 5K+ Interviews</span></li>
+    </ul>
+    <a href="#">View all companies ➜</a>
+  </div>
+
+  <div class="interview-card roles">
+    <h4>Interview questions by role</h4>
+    <ul>
+      <li>Software Engineer <span>(7.2K+ questions)</span></li>
+      <li>Business Analyst <span>(2.8K+ questions)</span></li>
+      <li>Consultant <span>(2.4K+ questions)</span></li>
+      <li>Financial Analyst <span>(894 questions)</span></li>
+      <li>Sales & Marketing <span>(991 questions)</span></li>
+      <li>Quality Engineer <span>(1.3K+ questions)</span></li>
+    </ul>
+    <a href="#">View all roles ➜</a>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="footer-container">
+    
+    <div class="footer-section">
+      <div class="footer-logo">
+        <img src="logo.png" alt="">
+        <span>TownJob</span>
+      </div>
+      <p>Connect with us</p>
+      <div class="social-icons">
+        <a href="#"><img src="fackbook logo.svg" alt="Facebook"></a>
+        <a href="#"><img src="insta logo.svg" alt="Instagram"></a>
+        <a href="#"><img src="x logo.svg" alt="Twitter"></a>
+        <a href="#"><img src="linked in logo.svg" alt="LinkedIn"></a>
+      </div>
+    </div>
+
+    
+    <div class="footer-section">
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Find Local Jobs</a></li>
+        <li><a href="#">Remote Work</a></li>
+        <li><a href="#">Post a Job</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Report a Problem</a></li>
+        <li><a href="#">Trust & Safety</a></li>
+        <li><a href="#">Feedback</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-section app-section">
+      <h4>Get the App</h4>
+      <p>Find jobs anytime, anywhere</p>
+      <div class="app-badges">
+        <a href="#"><img src="google logo for footer.png" alt="Google Play"></a>
+        <a href="#"><img src="app store footer for logo.png" alt="App Store"></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    &copy; 2025 TownJob. All rights reserved.
+  </div>
+</footer>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
